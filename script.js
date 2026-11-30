@@ -105,13 +105,14 @@ for (const student of studentScores) {
     console.log(student.science);
 
 }
-const foundStudent = students.find(student => student.name === "Kwame");
+const foundStudent = studentScores.find(student => student.name === "Faith");
 console.log(foundStudent);
-const passed = students.filter(student => student.mathematics >= 50);
-console.log(passed);
-const names = students.map(student => student.name);
-console.log(names);
 
+const passed = studentScores.filter(student => student.mathematics >= 50);
+console.log(passed);
+
+const names = studentScores.map(student => student.name);
+console.log(names);
     
     
 
